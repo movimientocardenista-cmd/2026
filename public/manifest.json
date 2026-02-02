@@ -1,0 +1,21 @@
+{
+  "name": "Frente Cardenista App",
+  "short_name": "Frente",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#dc2626",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://horizons-cdn.hostinger.com/3951ebcb-0c20-4478-9cf2-fbdb4a3bdec7/f4b34f937684d2302b540690c94be231.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://horizons-cdn.hostinger.com/3951ebcb-0c20-4478-9cf2-fbdb4a3bdec7/f4b34f937684d2302b540690c94be231.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

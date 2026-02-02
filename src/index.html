@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expresión Radio | En Vivo</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #001a33 0%, #003366 100%);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .player-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(4px);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; letter-spacing: 2px; }
+        .status { color: #00d4ff; font-weight: bold; text-transform: uppercase; font-size: 0.9rem; margin-bottom: 2rem; }
+        audio { width: 300px; filter: invert(100%) hue-rotate(180deg) brightness(1.5); }
+        .footer { margin-top: 2rem; font-size: 0.8rem; opacity: 0.6; }
+    </style>
+</head>
+<body>
+    <div class="player-card">
+        <h1>EXPRESIÓN RADIO</h1>
+        <div class="status">● En Vivo desde el Norte</div>
+        
+        <audio controls autoplay>
+            <source src="http://46.202.179.151:8000/expresion-radio" type="audio/mpeg">
+            Tu navegador no soporta la reproducción de audio.
+        </audio>
+
+        <div class="footer">Señal Independiente - Coahuila / Nuevo León</div>
+    </div>
+</body>
+</html>
